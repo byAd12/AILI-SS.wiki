@@ -1,5 +1,5 @@
 # MiniBoy Terms of Service
-## Creation date: **26/7/2022** | Last updated at: **26/7/2022** | ©️ Owner: **byAd12**
+### Creation date: **26/7/2022** | Last updated at: **26/7/2022** | ©️ Owner: **byAd12**
 
 Your use of our bot "MiniBoy" implies that you agree to the Terms stated on this page, and these Terms will remain in effect while you use the service.
 
@@ -18,7 +18,7 @@ We do uphold the right to warn/ban in these circumstances.
 **Data that we collect:**
 
 * We store your id.
-* We sotre your guild id and channel id if you are ussing a system that we provide.
+* We store your guild id and channel id if you are ussing a system that we provide.
 
 We reserve the right to change, modify, add, or remove portions of our Terms at any time, and you will still be expected to comply. 
 It is recommended to check this page periodically for changes.
