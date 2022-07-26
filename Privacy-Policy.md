@@ -17,7 +17,7 @@ We use the data to:
 
 * Provide good services
 * Provide custom support to our clients
-* To prevent technical issues
+* To prevent technical issues on our service
 * To monitor the usage of our Service
 
 ## Data storage time
