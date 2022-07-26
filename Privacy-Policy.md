@@ -5,9 +5,6 @@ Creation date: **26/7/2022** | Last updated at: **26/7/2022** | ©️ Owner: **b
 
 We collect different types of information for various purposes to improve our services and user experiences. We also collect information on how the users use our service to improve the ussage of MiniBoy.
 
-We reserve the right to change, modify, add, or remove portions of our Privacy Policy.
-It is recommended to check this page periodically for changes.
-
 
 ## Data that we collect
 
@@ -24,4 +21,13 @@ We use the data to:
 * To monitor the usage of our Service
 
 ## Data storage time
+
+We will only store the data in secure files that will not be lost under any circumstances. The data is retained until someone stops using our service, for example, if you kick the bot from their server, it will be automatically deleted from our files.
+
+We don't store the data all the time, we just store it for periods of time.
+
+## Changes to Privacy Policy
+
+We reserve the right to change, modify, add, or remove portions of our Privacy Policy.
+It is recommended to check this page periodically for changes.
 
