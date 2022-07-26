@@ -11,7 +11,7 @@ We collect different types of information for various purposes to improve our se
 * We store your Discord id.
 * We store your guild id and channel id if you are ussing a system that we provide.
 
-## Use of Data
+## Use of the Data
 
 We use the data to:
 
