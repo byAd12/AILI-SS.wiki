@@ -26,8 +26,15 @@ We will only store the data in secure files that will not be lost under any circ
 
 We don't store the data all the time, we just store it for periods of time.
 
-## Changes to Privacy Policy
+## Changes to our Privacy Policy
 
 We reserve the right to change, modify, add, or remove portions of our Privacy Policy.
 It is recommended to check this page periodically for changes.
 
+## Data security
+
+We remember that we **never** sell or transfer the data to other people. This is private so you are safe.
+
+## Contact us
+
+To contact us you can go on our [support server](https://discord.gg/aWQwP23T4M).
