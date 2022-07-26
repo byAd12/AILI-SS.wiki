@@ -1,4 +1,5 @@
 # MiniBoy Terms of Service
+## Creation date: **26/7/2022** | Last updated at: **26/7/2022** | ©️ Owner: **byAd12**
 
 Your use of our bot "MiniBoy" implies that you agree to the Terms stated on this page, and these Terms will remain in effect while you use the service.
 
